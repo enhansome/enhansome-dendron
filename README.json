@@ -15,11 +15,11 @@
             "id": 15019962,
             "language": "Markdown",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T17:24:58Z",
-            "open_issues": 313,
+            "last_commit": "2026-11-29T21:21:55Z",
+            "open_issues": 323,
             "owner": "tldr-pages",
             "repo": "tldr",
-            "stars": 64331,
+            "stars": 64337,
             "topics": [
               "android",
               "bsd",
@@ -551,10 +551,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2024-11-19T14:00:38Z",
-            "open_issues": 189,
+            "open_issues": 190,
             "owner": "trimstray",
             "repo": "the-book-of-secret-knowledge",
-            "stars": 262112,
+            "stars": 262390,
             "topics": [
               "awesome",
               "awesome-list",
@@ -595,7 +595,7 @@
             "open_issues": 24,
             "owner": "sindresorhus",
             "repo": "awesome-nodejs",
-            "stars": 67662,
+            "stars": 67673,
             "topics": [
               "awesome",
               "awesome-list",
@@ -623,7 +623,7 @@
             "open_issues": 51,
             "owner": "tiimgreen",
             "repo": "github-cheat-sheet",
-            "stars": 60657,
+            "stars": 60680,
             "topics": [
               "awesome",
               "awesome-list",
@@ -655,7 +655,7 @@
                 "open_issues": 70,
                 "owner": "ibraheemdev",
                 "repo": "modern-unix",
-                "stars": 33037,
+                "stars": 33038,
                 "topics": [
                   "cli",
                   "command-line",
@@ -680,7 +680,7 @@
             "open_issues": 197,
             "owner": "alebcay",
             "repo": "awesome-shell",
-            "stars": 38040,
+            "stars": 38042,
             "topics": [
               "awesome",
               "awesome-list",
@@ -710,7 +710,7 @@
             "open_issues": 95,
             "owner": "viatsko",
             "repo": "awesome-vscode",
-            "stars": 29278,
+            "stars": 29282,
             "topics": [
               "awesome",
               "awesome-list",
@@ -740,10 +740,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2024-09-01T20:32:39Z",
-            "open_issues": 380,
+            "open_issues": 385,
             "owner": "sdras",
             "repo": "awesome-actions",
-            "stars": 28470,
+            "stars": 28476,
             "topics": [
               "actions",
               "actions-list",
@@ -858,7 +858,7 @@
             "open_issues": 33,
             "owner": "MaggieAppleton",
             "repo": "digital-gardeners",
-            "stars": 4882,
+            "stars": 4883,
             "topics": [
               "digital-garden",
               "digital-gardening",
@@ -882,7 +882,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-10-23T08:16:08Z",
-            "open_issues": 133,
+            "open_issues": 138,
             "owner": "dictcp",
             "repo": "awesome-git",
             "stars": 2984,
@@ -925,7 +925,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:43:26.133Z",
+    "last_updated": "2026-11-29T23:03:10.585Z",
     "original_repository_info": {
       "archived": false,
       "description": "A big list of Dendron docs, talks, tools, examples, articles, extensions, vaults, showcases, and more that the internet has to offer.",
