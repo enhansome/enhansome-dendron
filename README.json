@@ -15,11 +15,11 @@
             "id": 15019962,
             "language": "Markdown",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T06:09:09Z",
-            "open_issues": 323,
+            "last_commit": "2026-12-02T13:54:54Z",
+            "open_issues": 319,
             "owner": "tldr-pages",
             "repo": "tldr",
-            "stars": 64337,
+            "stars": 64347,
             "topics": [
               "android",
               "bsd",
@@ -445,7 +445,7 @@
                 "open_issues": 41,
                 "owner": "alxnbl",
                 "repo": "onenote-md-exporter",
-                "stars": 1678,
+                "stars": 1681,
                 "topics": [
                   "evernote",
                   "joplin",
@@ -554,7 +554,7 @@
             "open_issues": 190,
             "owner": "trimstray",
             "repo": "the-book-of-secret-knowledge",
-            "stars": 262709,
+            "stars": 263025,
             "topics": [
               "awesome",
               "awesome-list",
@@ -595,7 +595,7 @@
             "open_issues": 24,
             "owner": "sindresorhus",
             "repo": "awesome-nodejs",
-            "stars": 67680,
+            "stars": 67693,
             "topics": [
               "awesome",
               "awesome-list",
@@ -623,7 +623,7 @@
             "open_issues": 51,
             "owner": "tiimgreen",
             "repo": "github-cheat-sheet",
-            "stars": 60718,
+            "stars": 60744,
             "topics": [
               "awesome",
               "awesome-list",
@@ -655,7 +655,7 @@
                 "open_issues": 70,
                 "owner": "ibraheemdev",
                 "repo": "modern-unix",
-                "stars": 33041,
+                "stars": 33040,
                 "topics": [
                   "cli",
                   "command-line",
@@ -680,7 +680,7 @@
             "open_issues": 197,
             "owner": "alebcay",
             "repo": "awesome-shell",
-            "stars": 38050,
+            "stars": 38057,
             "topics": [
               "awesome",
               "awesome-list",
@@ -707,10 +707,10 @@
             "language": "JavaScript",
             "license": "CC0-1.0",
             "last_commit": "2026-06-21T09:36:55Z",
-            "open_issues": 95,
+            "open_issues": 99,
             "owner": "viatsko",
             "repo": "awesome-vscode",
-            "stars": 29285,
+            "stars": 29288,
             "topics": [
               "awesome",
               "awesome-list",
@@ -740,10 +740,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2024-09-01T20:32:39Z",
-            "open_issues": 390,
+            "open_issues": 392,
             "owner": "sdras",
             "repo": "awesome-actions",
-            "stars": 28479,
+            "stars": 28486,
             "topics": [
               "actions",
               "actions-list",
@@ -773,7 +773,7 @@
             "open_issues": 10,
             "owner": "sindresorhus",
             "repo": "awesome-electron",
-            "stars": 27380,
+            "stars": 27383,
             "topics": [
               "awesome",
               "awesome-list",
@@ -858,7 +858,7 @@
             "open_issues": 33,
             "owner": "MaggieAppleton",
             "repo": "digital-gardeners",
-            "stars": 4882,
+            "stars": 4884,
             "topics": [
               "digital-garden",
               "digital-gardening",
@@ -885,7 +885,7 @@
             "open_issues": 142,
             "owner": "dictcp",
             "repo": "awesome-git",
-            "stars": 2985,
+            "stars": 2986,
             "topics": [
               "awesome",
               "awesome-list",
@@ -925,7 +925,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:37:04.035Z",
+    "last_updated": "2026-12-02T14:22:59.502Z",
     "original_repository_info": {
       "archived": false,
       "description": "A big list of Dendron docs, talks, tools, examples, articles, extensions, vaults, showcases, and more that the internet has to offer.",
